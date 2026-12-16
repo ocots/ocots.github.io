@@ -14,7 +14,7 @@ npm run build
 ```
 
 - **Style**: the colours, fonts and sizes come from [ocots-style](https://github.com/ocots/ocots-style), a submodule pinned on a tag. `npm run dev` and `npm run build` first run `ocots-style build`, which writes the CSS imported by `docs/.vitepress/theme/index.ts`. To update: `git -C ocots-style fetch --tags && git -C ocots-style checkout vX.Y.Z`, then commit.
-- **Navigation bar**: `docs/.vitepress/nav.ts`, the same file in the three sites.
+- **Navigation bar**: `ocots-style/vitepress/nav.ts`, shared by the three sites.
 - **CV pages** (`docs/cv/`, `docs/fr/cv/`) and `docs/public/cv_cots.pdf` are generated from the private repository `ocots/cv-data` (`scripts/site.py`, see its README). Do not edit them by hand.
 - **Other static pages**: `docs/public/` (for example `visio/`).
 

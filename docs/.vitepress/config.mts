@@ -1,5 +1,5 @@
 import { defineConfig } from 'vitepress'
-import { nav } from './nav'
+import { nav } from '../../ocots-style/vitepress/nav'
 
 export default defineConfig({
   title: 'Olivier Cots',
