@@ -4,60 +4,60 @@
 
 ## Current position
 
-**Maître de conférences**, Toulouse INP - ENSEEIHT, Sciences du Numérique  
-Laboratory : IRIT, UMR CNRS 5505, APO (Algorithmes Parallèles et Optimisation)  
-HDR : 2026  
+**Associate professor**, Toulouse INP - ENSEEIHT, Computer Science and Telecommunications  
+Laboratory: IRIT, UMR CNRS 5505, APO (Parallel Algorithms and Optimization)  
+HDR: 2026  
 [GitHub](https://github.com/ocots) · [ORCID](https://orcid.org/0000-0002-4703-4369) · [HAL](https://cv.hal.science/ocots)
 
 ## Degrees
 
-- **2026** — Habilitation à diriger des recherches en mathématiques appliquées, Toulouse INP
-  - *Méthodes de résolution pour le contrôle optimal géométrique et applications*
-- **2012** — Doctorat en mathématiques appliquées, Université de Bourgogne, IMB
-  - *Contrôle optimal géométrique : méthodes homotopiques et applications*
-- **2009** — Diplôme d'ingénieur N7, spécialisation mathématiques appliquées et informatique, Toulouse INP - ENSEEIHT
-- **2009** — Master Recherche en Systèmes Informatiques et Génie Logiciel, Toulouse INP
-- **2006** — Classes préparatoires aux grandes écoles (MPSI/MP), Lycée Montaigne, Bordeaux
-- **2004** — Baccalauréat scientifique, spécialité mathématiques, Lycée Georges-Leygues, Villeneuve-sur-Lot
+- **2026** — Habilitation to supervise research (HDR) in applied mathematics, Toulouse INP
+  - *Solution methods for geometric optimal control and applications*
+- **2012** — PhD in applied mathematics, University of Burgundy, IMB
+  - *Geometric optimal control: homotopy methods and applications*
+- **2009** — Engineering degree (N7), specialisation in applied mathematics and computer science, Toulouse INP - ENSEEIHT
+- **2009** — Research Master in Computer Systems and Software Engineering, Toulouse INP
+- **2006** — Preparatory classes for the French grandes écoles (MPSI/MP), Montaigne high school, Bordeaux
+- **2004** — Scientific baccalaureate (French high-school diploma), mathematics specialisation, Georges-Leygues high school, Villeneuve-sur-Lot
 
 ## Career
 
-- **2025 – 2026** — Délégation Inria (192 h), Inria Sophia Antipolis Méditerranée, équipe McTAO
-- **2014 – present** — Maître de conférences, ENSEEIHT & IRIT, équipe APO
-- **2012 – 2014** — Post-doctorant, Inria Sophia Antipolis Méditerranée, équipe McTAO
-- **2009** — Stage de M2 (6 mois), IRIT, équipe APO
-- **2009 – 2012** — Doctorant, moniteur en mathématiques appliquées, ENSEEIHT / Université de Bourgogne
-- **2008 – 2009** — Stage de M1 (2 mois), University of Minnesota, Computer Science and Engineering
+- **2025 – 2026** — Inria secondment (192 h), Inria Sophia Antipolis Méditerranée, McTAO team
+- **2014 – present** — Associate professor, ENSEEIHT & IRIT, APO team
+- **2012 – 2014** — Postdoctoral researcher, Inria Sophia Antipolis Méditerranée, McTAO team
+- **2009** — M2 internship (6 months), IRIT, APO team
+- **2009 – 2012** — PhD student and teaching assistant in applied mathematics, ENSEEIHT / University of Burgundy
+- **2008 – 2009** — M1 internship (2 months), University of Minnesota, Computer Science and Engineering
 
 ## PhD theses
 
-- **2027 – present** — **A. Pichon**, *Optimisation stochastique de trajectoires spatiales multi rendez-vous en poussée faible*, with J.-B. Caillau (encadrant)
-- **2027 – present** — **M. Cassou-Debat**, *Ré-optimisation multi-critère embarquée du plan de vol sous contrainte de temps d'arrivée*, with M. Mongeau (ENAC, co-directeur), S. Jan (IMT, co-encadrante)
-- **2021 – 2024** — **R. Dutto**, *Combinaison de méthodes de commande optimale et d'intelligence artificielle pour le contrôle d'un véhicule hybride ou électrique*
-- **2018 – 2021** — **B. Wembe**, *Problèmes de navigation de Zermelo avec symétrie de révolution et singularité (vortex)*, with J. Gergaud
-- **2014 – 2017** — **D. Goubinat**, *Trajectoires optimales d'un avion en phase de montée*, with J. Gergaud
+- **2027 – present** — **A. Pichon**, *Stochastic optimisation of low-thrust multi-rendezvous space trajectories*, with J.-B. Caillau (advisor)
+- **2027 – present** — **M. Cassou-Debat**, *Onboard multi-criteria flight plan re-optimisation under arrival time constraint*, with M. Mongeau (ENAC, co-supervisor), S. Jan (IMT, co-advisor)
+- **2021 – 2024** — **R. Dutto**, *Combining optimal control and artificial intelligence methods for the control of a hybrid or electric vehicle*
+- **2018 – 2021** — **B. Wembe**, *Zermelo navigation problems with rotational symmetry and singularity (vortex)*, with J. Gergaud
+- **2014 – 2017** — **D. Goubinat**, *Optimal trajectories of an aircraft in climb phase*, with J. Gergaud
 
 ## Projects
 
-- **2027 – present** — Thèse d'A. Pichon : optimisation stochastique de trajectoires spatiales multi rendez-vous en poussée faible, principal investigator
-- **2027 – present** — Thèse de M. Cassou-Debat : ré-optimisation multi-critère embarquée du plan de vol (suite du projet OPTIMIST), co-principal investigator
+- **2027 – present** — PhD thesis of A. Pichon: stochastic optimisation of low-thrust multi-rendezvous space trajectories, principal investigator
+- **2027 – present** — PhD thesis of M. Cassou-Debat: onboard multi-criteria flight plan re-optimisation (follow-up of the OPTIMIST project), co-principal investigator
 - **2022** — Singular perturbated problems and Julia package in optimal control, co-principal investigator
-- **2022** — Master classe en contrôle optimal à l'Université de Yaoundé I (Cameroun), porté par B. Wembe, supervisor
-- **2021 – 2024** — Encadrement de recherche, thèse de R. Dutto, principal investigator
-- **2020** — **IRRIGOP**, Commande optimale pour l'irrigation des cultures en situation de quota hydrique, partner
-- **2020** — Logiciel pilote pour le calcul de diagrammes thermodynamiques ternaires (stage N. Wouogang), co-principal investigator
-- **2019** — Contrôle Optimal des Procédés Inspirés par la Nature, partner
+- **2022** — Master class in optimal control at the University of Yaoundé I (Cameroon), led by B. Wembe, supervisor
+- **2021 – 2024** — Research supervision, PhD thesis of R. Dutto, principal investigator
+- **2020** — **IRRIGOP**, Optimal control for crop irrigation under water quotas, partner
+- **2020** — Pilot software for computing ternary thermodynamic diagrams (internship of N. Wouogang), co-principal investigator
+- **2019** — Optimal Control of Nature-Inspired Processes, partner
 - **2018 – 2020** — InDirect: HamPath and Bocop: Interfacing the solvers and beyond, co-principal investigator
 - **2017 – 2019** — Algebro-geometric techniques with applications to global optimal control for MRI, principal investigator
 - **2016 – 2017** — **ALCOS**, ALgorithmes, Contrôle Optimal et Séparation (LGC / APO-IRIT), co-principal investigator
-- **2014 – 2017** — Encadrement de recherche, thèse de D. Goubinat (avec J. Gergaud), co-principal investigator
+- **2014 – 2017** — Research supervision, PhD thesis of D. Goubinat (with J. Gergaud), co-principal investigator
 
 ## Software
 
-- **[HamPath](https://gitlab.inria.fr/ct/hampath)** — Méthodes indirectes, suivi de chemin différentiel, points conjugués. Seul programmeur. Utilisé > 10 ans en recherche et enseignement (N7, école d'été 2018), encore utilisé par des collaborateurs.
-- **[nutopy](https://ct.gitlabpages.inria.fr/nutopy)** — Évolution de HamPath (ADT Inria). Différentielle d'ordre 2 du flot hamiltonien. Utilisé à l'UBO et en enseignement (école CIMPA 2021).
-- **[control-toolbox](https://github.com/control-toolbox)** — Écosystème de packages Julia (OptimalControl.jl : modéliseur et solveur, méthodes directes et indirectes, CPU/GPU). Issu de l'ADT Inria (fusion Bocop/HamPath) avec J.-B. Caillau, P. Martinon et le SED Inria Sophia.
-- **[SMITH](https://toc-ce.gitlab.io/smith)** — Courbes d'univolatilité de mélanges ternaires (génie des procédés), avec J. Gergaud, N. Shcherbakova, N. Wouogang ; suite du projet ALCOS.
+- **[HamPath](https://gitlab.inria.fr/ct/hampath)** — Indirect methods, differential path following, conjugate points. Sole programmer. Used for more than 10 years in research and teaching (N7, 2018 summer school), still used by collaborators.
+- **[nutopy](https://ct.gitlabpages.inria.fr/nutopy)** — Evolution of HamPath (Inria ADT). Second-order differential of the Hamiltonian flow. Used at UBO and in teaching (CIMPA 2021 school).
+- **[control-toolbox](https://github.com/control-toolbox)** — Julia package ecosystem (OptimalControl.jl: modeller and solver, direct and indirect methods, CPU/GPU). Originates from the Inria ADT (Bocop/HamPath merger) with J.-B. Caillau, P. Martinon and the Inria Sophia SED.
+- **[SMITH](https://toc-ce.gitlab.io/smith)** — Univolatility curves of ternary mixtures (process engineering), with J. Gergaud, N. Shcherbakova, N. Wouogang; follow-up of the ALCOS project.
 
 ## Publications
 
