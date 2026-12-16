@@ -1,6 +1,8 @@
 # CV — Olivier Cots
 
-[Version courte](/fr/cv/)
+[Version courte](/fr/cv/) · [Académique](/fr/cv/academique) · [Enseignement](/fr/cv/enseignement) · **Version complète**
+
+[Télécharger le PDF (français)](/cv_cots.pdf)
 
 ## Poste actuel
 
@@ -89,6 +91,27 @@ HDR : 2026
 - **2023 – en cours** — **INSA Toulouse, formation ModIA (apprentissage)**, Calcul différentiel et EDO
 - **2024 – en cours** — **TSE, Master Économétrie, Statistiques**, Julia (15 h)
 - **Prépa des INP**, EDO classe prépa CPP (TP, 2018-2019 et 2019-2020), Kaplan : estimation de paramètres dans les EDO linéaires (2e année, depuis 2024-2025)
+
+## Cours enseignés
+
+- Contrôle optimal (M1)
+- Mesure et intégration (L3)
+- Automatique (L3)
+- Systèmes cyber-physiques (M1)
+- Optimisation (L3)
+- Optimisation numérique (M1)
+- Équations différentielles ordinaires (M1)
+- Équations aux dérivées partielles (L3)
+- Calcul scientifique (L3)
+- Apprentissage profond (M1)
+- Interpolation et approximation géométrique (M1)
+- Algèbre linéaire (L3 / M1)
+- Calcul différentiel et EDO (ModIA) (M1)
+- Mathématiques (Prépa des INP) (L2)
+
+::: tip
+Supports de cours : [ocourses.github.io](https://ocourses.github.io/).
+:::
 
 ## Responsabilités collectives
 

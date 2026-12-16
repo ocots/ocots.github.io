@@ -1,6 +1,8 @@
 # CV — Olivier Cots
 
-[Full version](/cv/complet)
+**Short** · [Academic](/cv/academique) · [Teaching](/cv/enseignement) · [Full](/cv/complet)
+
+[Download the PDF (French)](/cv_cots.pdf)
 
 ## Current position
 
