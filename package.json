@@ -1,25 +1,14 @@
 {
   "name": "ocots.github.io",
-  "version": "1.0.0",
-  "description": "Modern, responsive, accessible personal website for Olivier Cots.",
-  "main": "index.js",
   "scripts": {
+    "tokens": "./ocots-style/bin/ocots-style build",
+    "predev": "npm run tokens",
+    "prebuild": "npm run tokens",
     "dev": "vitepress dev docs",
     "build": "vitepress build docs"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/ocots/ocots.github.io.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/ocots/ocots.github.io/issues"
-  },
-  "homepage": "https://github.com/ocots/ocots.github.io#readme",
   "devDependencies": {
     "vitepress": "^1.6.4"
-  }
+  },
+  "private": true
 }

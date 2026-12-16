@@ -1,53 +1,23 @@
-# Olivier Cots — Personal Website
+# ocots.github.io
 
-Modern, responsive, accessible personal website for Olivier Cots.
+Personal website of Olivier Cots, [ocots.github.io](https://ocots.github.io): VitePress, English by default and French under `/fr`.
 
-- Tech: Plain HTML/CSS/JS (no build step), dark mode, mobile menu, smooth scrolling.
-- Hosting target: GitHub Pages at `ocots.github.io` (user site).
+Sister sites with the same navigation bar and style: [ocourses.github.io](https://ocourses.github.io) (courses) and [oresearchlab.github.io](https://oresearchlab.github.io) (research).
 
-## Local preview
+## Develop
 
-You can open `index.html` directly in a browser. For a quick local server (optional):
+```bash
+git clone --recurse-submodules git@github.com:ocots/ocots.github.io.git
+npm ci
+npm run dev      # http://localhost:5173
+npm run build
+```
 
-- Python 3: `python3 -m http.server 8000`
-- Node: `npx serve`
+- **Style**: the colours, fonts and sizes come from [ocots-style](https://github.com/ocots/ocots-style), a submodule pinned on a tag. `npm run dev` and `npm run build` first run `ocots-style build`, which writes the CSS imported by `docs/.vitepress/theme/index.ts`. To update: `git -C ocots-style fetch --tags && git -C ocots-style checkout vX.Y.Z`, then commit.
+- **Navigation bar**: `docs/.vitepress/nav.ts`, the same file in the three sites.
+- **CV pages** (`docs/cv/`, `docs/fr/cv/`) and `docs/public/cv_cots.pdf` are generated from the private repository `ocots/cv-data` (`scripts/site.py`, see its README). Do not edit them by hand.
+- **Other static pages**: `docs/public/` (for example `visio/`).
 
-Then visit `http://localhost:8000`.
+## Deploy
 
-## Deploy to GitHub Pages (user site)
-
-User pages for `ocots.github.io` are served from the root of the `main` branch of the repository `github.com/ocots/ocots.github.io`.
-
-1. Create or clone your repo:
-   - If not created yet: create `ocots/ocots.github.io` on GitHub (Public).
-   - Clone it locally.
-
-2. Copy the files from this folder into that repo root:
-   - `index.html`
-   - `assets/` directory
-   - Optional: `.nojekyll` (to disable Jekyll processing)
-
-3. Commit and push:
-   ```bash
-   git add .
-   git commit -m "Publish personal website"
-   git push origin main
-   ```
-
-4. Visit https://ocots.github.io after a minute. If it doesn't load, check the repo settings under Pages.
-
-## Customization
-
-- Edit content in `index.html` sections: About, Research, Publications, Teaching, Software, Contact.
-- Tweak styles in `assets/css/style.css` (colors, spacing, typography).
-- Favicon at `assets/icons/favicon.svg`.
-
-## Accessibility and performance
-
-- Uses semantic HTML and skip-link.
-- Prefers reduced JS; no frameworks.
-- Dark mode with `prefers-color-scheme` and local toggle.
-
-## License
-
-MIT — You are free to reuse this structure and theme with attribution.
+GitHub Actions (`.github/workflows/deploy.yml`) builds and publishes on every push to `main`. In the repository settings, Pages, the source is "GitHub Actions".
