@@ -1,0 +1,3 @@
+[submodule "ocots-style"]
+	path = ocots-style
+	url = https://github.com/ocots/ocots-style
