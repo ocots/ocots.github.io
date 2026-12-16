@@ -4,7 +4,7 @@ hero:
   name: Olivier Cots
   text: Maître de conférences en mathématiques appliquées
   tagline: Contrôle optimal — géométrie, algorithmes, applications
-  image: { src: /figs/ocots.png, alt: Olivier Cots }
+  image: { src: /figs/ocots.jpg, alt: Olivier Cots }
   actions:
     - { theme: brand, text: Recherche, link: https://oresearchlab.github.io/ }
     - { theme: alt, text: Cours, link: https://ocourses.github.io/ }

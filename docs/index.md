@@ -4,7 +4,7 @@ hero:
   name: Olivier Cots
   text: Associate professor of applied mathematics
   tagline: Optimal control — geometry, algorithms, applications
-  image: { src: /figs/ocots.png, alt: Olivier Cots }
+  image: { src: /figs/ocots.jpg, alt: Olivier Cots }
   actions:
     - { theme: brand, text: Research, link: https://oresearchlab.github.io/ }
     - { theme: alt, text: Courses, link: https://ocourses.github.io/ }
