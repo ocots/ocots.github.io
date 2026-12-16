@@ -1,0 +1,12 @@
+:root {
+  --vp-c-brand-1: #1f6feb;
+  --vp-c-brand-2: #3b82f6;
+  --vp-c-brand-3: #1f6feb;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #1f6feb 30%, #14b8a6);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #1f6feb55 50%, #14b8a655 50%);
+  --vp-home-hero-image-filter: blur(44px);
+}
+.VPImage.image-src { border-radius: 50%; }
+.VPFeature { transition: transform .15s; }
+.VPFeature:hover { transform: translateY(-2px); }
