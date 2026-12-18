@@ -1,1 +1,1 @@
-export { default } from '../../../ocots-style/vitepress/theme'
+export { default } from '../../../design-tokens/vitepress/theme'

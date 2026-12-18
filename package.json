@@ -1,7 +1,7 @@
 {
   "name": "ocots.github.io",
   "scripts": {
-    "tokens": "./ocots-style/bin/ocots-style build",
+    "tokens": "./design-tokens/bin/ocots-style build",
     "predev": "npm run tokens",
     "prebuild": "npm run tokens",
     "dev": "vitepress dev docs",
